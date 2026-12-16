@@ -1,0 +1,17 @@
+[
+  {
+    "id": "Base",
+    "sample": null,
+    "seconds": 600
+  },
+  {
+    "id": "Light",
+    "sample": "Base",
+    "seconds": 540
+  },
+  {
+    "id": "Dark",
+    "sample": "Base",
+    "seconds": 690
+  }
+]

@@ -1,0 +1,28 @@
+[
+  [
+    {
+      "id": "Light",
+      "seconds": 540
+    },
+    {
+      "id": "Base",
+      "seconds": 600
+    },
+    {
+      "id": "Dark",
+      "seconds": 690
+    }
+  ],
+  [
+    {
+      "a.id": "Dark",
+      "a.seconds": 690,
+      "b.seconds": 600
+    },
+    {
+      "a.id": "Light",
+      "a.seconds": 540,
+      "b.seconds": 600
+    }
+  ]
+]
