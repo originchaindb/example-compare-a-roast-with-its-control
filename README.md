@@ -1,6 +1,6 @@
 # Compare a roast with its control
 
-**Coffee roasting** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3208) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#compare-a-roast-with-its-control)
+**Coffee roasting** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3208)
 
 **How far did the recipe move?** A roaster tests two timings against the same reference. Writing the control once keeps each comparison anchored to a particular trial.
 
